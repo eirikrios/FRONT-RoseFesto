@@ -1,14 +1,20 @@
+// src/App.js
+import React from 'react';
 import Banner from './componentes/Banner';
-import Header from './componentes/Header';
-import Dashboard from './componentes/Dashboard'; // Importando o componente correto
+import WelcomePage from './componentes/WelcomePage';
+import EquipamentChoice from './componentes/EquipamentChoice';
 
 function App() {
-  // A lógica de formulário foi removida, o App.js fica mais simples
   return (
     <div className="App">
-      <Banner /> 
-      <Header />
-      <Dashboard />
+      <Banner />
+      {/* Banner e WelcomePage juntos em uma tela inicial */}
+      <WelcomePage />  
+
+      {/* Seção de destino do scroll */}
+      <div id="equipament-section">
+        <EquipamentChoice />
+      </div>
     </div>
   );
 }

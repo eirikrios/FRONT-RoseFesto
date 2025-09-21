@@ -1,0 +1,19 @@
+/* src/componentes/CylinderReportButton.css */
+
+.pdf-button {
+  background-color: #ba408a; /* rosa */
+  color: white; /* letras brancas */
+  font-size: 1.2rem; /* um pouco maior */
+  font-weight: bold;
+  padding: 0.75rem 1.5rem; /* maior botão */
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  float: right; /* lado direito */
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.pdf-button:hover {
+  background-color: #ba408a; /* rosa mais escuro ao passar o mouse */
+  transform: scale(1.05);
+}
