@@ -4,8 +4,17 @@ import {
   AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer
 } from 'recharts';
 
-const CylinderHistoryChart = ({ title, tagAvancado, tagRecuado, value }) => {
+
+const CylinderHistoryChart = ({ title, tagAvancado, tagRecuado, value, corSemaforo }) => {
   const [data, setData] = useState([]);
+
+  const SEMAFORO_CHART_COLORS = {
+    VERDE: '#22c55e',    // Verde
+    AMARELO: '#facc15', // Amarelo
+    VERMELHO: '#ef4444', // Vermelho
+  };
+
+  const chartColor = SEMAFORO_CHART_COLORS[corSemaforo] || '#8884d8';
 
   useEffect(() => {
     const fetchHistory = async () => {
@@ -74,8 +83,8 @@ const CylinderHistoryChart = ({ title, tagAvancado, tagRecuado, value }) => {
         <AreaChart data={data} margin={{ top: 5, right: 30, left: 20, bottom: 5 }}>
           <defs>
             <linearGradient id="colorValor" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="5%" stopColor="#8884d8" stopOpacity={0.8}/>
-              <stop offset="95%" stopColor="#8884d8" stopOpacity={0}/>
+              <stop offset="5%" stopColor={chartColor} stopOpacity={0.8}/>
+              <stop offset="95%" stopColor={chartColor} stopOpacity={0}/>
             </linearGradient>
           </defs>
           <CartesianGrid strokeDasharray="3 3" vertical={false} />
@@ -99,7 +108,7 @@ const CylinderHistoryChart = ({ title, tagAvancado, tagRecuado, value }) => {
           <Area
             type="stepAfter"
             dataKey="valor"
-            stroke="#8884d8"
+            stroke={chartColor}
             fillOpacity={1}
             fill="url(#colorValor)"
             isAnimationActive={false}

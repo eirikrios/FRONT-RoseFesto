@@ -2,16 +2,13 @@ import React, { useState, useEffect, useRef } from 'react';
 import styles from './CylinderStatus.module.css';
 import Ciindro1SolidWorks from '../../../assets/Ciindro1SolidWorks.webp';
 
-const Cylinder1Status = () => {
+const Cylinder1Status = ({ corSemaforo, onCorSemaforoChange }) => {
   const [status, setStatus] = useState('EM CURSO');
   const [Pressao, setPressao] = useState('—');
 
   // textos prontos para exibição
   const [velAvanco, setVelAvanco] = useState('—');     // apenas avanço
   const [velCiclo, setVelCiclo] = useState('—');       // ida+volta (ciclo)
-
-  // Novo estado para controlar a cor do semáforo na UI
-  const [corSemaforo, setCorSemaforo] = useState('VERDE')
 
   const prevStatusRef = useRef(null);
   const avancosRef = useRef([]); // timestamps (ms) de cada transição para AVANÇADO
@@ -90,7 +87,7 @@ const Cylinder1Status = () => {
 
     // 3. Atualiza o estado do React apenas se a cor mudar
     if (novaCor !== corSemaforo) {
-      setCorSemaforo(novaCor);
+      onCorSemaforoChange(novaCor);
     }
   };
 
