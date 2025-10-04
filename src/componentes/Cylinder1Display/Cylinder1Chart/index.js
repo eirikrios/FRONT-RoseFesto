@@ -6,8 +6,8 @@ const Cylinder1Chart = ({ status }) => {
   return (
     <div className="bg-white rounded-lg p-6 shadow-xl w-full text-center">
       <CylinderHistoryChart 
-        title="Histórico Cilindro 1" 
-        tagAvancado="Avancado_1S2" 
+        title="Histórico DSNU-20-100-PPV" 
+        tagAvancado="Avançado_1S2" 
         tagRecuado="Recuado_1S1"
         value={status} 
       />

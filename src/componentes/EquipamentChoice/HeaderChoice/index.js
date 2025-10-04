@@ -5,7 +5,7 @@ import styles from './HeaderChoice.module.css';
 const HeaderChoice = () => {
   return (
     <header className={styles.header}>
-      <h1 className={styles.title}>Escolha o modelo</h1>
+      <h1 className={styles.title}>Escolha o Produto</h1>
     </header>
   );
 };

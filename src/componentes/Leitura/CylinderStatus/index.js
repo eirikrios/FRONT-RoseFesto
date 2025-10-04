@@ -16,13 +16,13 @@ const CylinderStatus = () => {
 
         <div className={styles.textColumn}> 
           <p className={styles.editableTextTitle} contentEditable="true">
-            Cilindro DSNU
+            Atuador
           </p>
           <p className={styles.editableTextSubtitle} contentEditable="true">
-            Status:
+            Posição da Haste:
           </p>
           <p className={styles.editableTextSubtitle} contentEditable="true">
-            Velocidade Média:  
+            Velocidade Média de Funcionamento:  
           </p>
         </div>
 

@@ -16,7 +16,7 @@ const Cylinder2Display = () => {
       <div ref={chartsRef}>
         <div className="mt-6 bg-white rounded-lg p-6 shadow-xl w-full text-center">
           <CylinderHistoryChart 
-            title="Histórico Cilindro 2"
+            title="Histórico DSBC"
             tagAvancado="Avancado_2S2"
             tagRecuado="Recuado_2S1"
           />
@@ -24,14 +24,14 @@ const Cylinder2Display = () => {
 
         {/* Gráfico das válvulas */}
         <CylinderValveChart
-          title="Cilindro 2"
+          title="DSBC"
           tagV1="V2_12"
           tagV2="V2_14"
         />
       </div>
 
       {/* Botão de PDF */}
-      <CylinderReport chartsRef={chartsRef} cylinderTitle="DSNU 2" cylinderStatus="AVANÇADO" />
+      <CylinderReport chartsRef={chartsRef} cylinderTitle="DSBC" cylinderStatus="AVANÇADO" />
     </div>
   );
 };

@@ -21,10 +21,19 @@ const CilindroDsnu2 = ({ onClick }) => { // recebe uma função onClick
 
         <div className={styles.textColumn}> 
           <p className={styles.editableTextTitle} contentEditable="true">
-            Cilindro DSNU
+            Atuador Normalizado DSBC 40-180-PPV
           </p>
           <p className={styles.editableTextSubtitle} contentEditable="true">
-            O cilindro DSNU da Festo é um atuador pneumático de dupla ação, normalizado conforme a norma ISO 6432, que se destaca por seu design redondo, compacto e flexível. Ele é amplamente utilizado em sistemas de automação industrial para realizar movimentos lineares de forma precisa e eficiente
+            Diâmetro do êmbolo: 40 mm
+
+            Curso: 180 mm
+            Área efetiva do pistão: 1256 mm²
+            Força teórica (a 6 bar):
+            Avanço ≈ 754 N
+            Recuo ≈ 678 N
+            Pressão de operação: 1 a 12 bar
+            Velocidade de operação: 0.1 a 1.5 m/s
+            Amortecimento: PPV (pneumático regulável em ambas extremidades)
           </p>
         </div>
 

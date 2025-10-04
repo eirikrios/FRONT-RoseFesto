@@ -1,9 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import styles from './CylinderStatus.module.css'; 
 import Cilindro2_SolidWorks from '../../../assets/Cilindro2_SolidWorks.jpg';
+import Modelo3D_DSBC from '../../../../src/componentes/Modelo3D_DSBC';
 
 const Cylinder2Status = () => {
-  const [status, setStatus] = useState("POSIÇÃO INDEFINIDA");
+  const [status, setStatus] = useState("EM CURSO");
   const [velocidadeMedia, setVelocidadeMedia] = useState("—"); // espaço reservado para velocidade
 
   useEffect(() => {
@@ -14,7 +15,7 @@ const Cylinder2Status = () => {
         setStatus(data.statusCilindro2); // ou data.statusCilindro2, conforme o cilindro
         setVelocidadeMedia(data.velocidadeMedia || "—"); // se o backend fornecer
       } catch (error) {
-        console.error("Erro ao buscar o status do cilindro:", error);
+        console.error("Erro ao buscar o status do atuador:", error);
       }
     };
 
@@ -34,23 +35,19 @@ const Cylinder2Status = () => {
     <section>
       <div className={styles.mainContentWrapper}> 
 
-        <div className={styles.imageColumn}>
-          <img 
-            src={Cilindro2_SolidWorks} 
-            alt="Imagem do cilindro" 
-            className={styles.responsiveImage} 
-          />
-        </div>
+           <div className={styles.imageColumn}>
+              <Modelo3D_DSBC />
+            </div>
 
         <div className={styles.textColumn}> 
           <p className={styles.editableTextTitle}>
-            Cilindro DSNU 2
+            Atuador Normalizado DSBC
           </p>
           <p className={styles.editableTextSubtitle}>
-            Status: <span style={{ color: getColor(), fontWeight: 'bold' }}>{status}</span>
+            Posição da Haste: <span style={{ color: getColor(), fontWeight: 'bold' }}>{status}</span>
           </p>
           <p className={styles.editableTextSubtitle}>
-            Velocidade Média: <span style={{ fontWeight: 'bold' }}>{velocidadeMedia}</span>
+            Velocidade Média de Funcionamento: <span style={{ fontWeight: 'bold' }}>{velocidadeMedia}</span>
           </p>
         </div>
 

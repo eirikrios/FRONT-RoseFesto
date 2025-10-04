@@ -13,10 +13,10 @@ const WelcomePage = () => {
       {/* Parte de cima (65% da tela) */}
       <div className="top-section">
         <h2 className="fade-in delay-1">
-          Bem-vindo ao Nosso Sistema!
+          Bem-vindo ao Digital Twin Festo!
         </h2>
         <p className="fade-in delay-2">
-          Descubra o futuro do monitoramento em tempo real com nossa solução inovadora.
+          Descubra o futuro do monitoramento e simulação em tempo real com a solução Digital Twin Rose
         </p>
         <a
           href="#equipament-section"
@@ -34,8 +34,8 @@ const WelcomePage = () => {
       {/* Parte de baixo (35% da tela) */}
       <div className="info-box">
         <p className="fade-in delay-4">
-          Este sistema foi desenvolvido para otimizar a sua experiência de monitoramento em tempo real,
-          trazendo tecnologia avançada para o seu dia a dia.
+          O Digital Twin foi desenvolvido para monitorar e prever falhas de um sistema por meio de uma simulação,
+           possibilitando uma manutenção preventiva antes das falhas e, consequentemente, menores interrupções na linha de produção.
         </p>
       </div>
     </section>

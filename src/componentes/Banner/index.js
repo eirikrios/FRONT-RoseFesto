@@ -1,13 +1,12 @@
-import './Banner.css'
+import './Banner.css';
+import ROSEhead from '../../assets/ROSE_head.png'; // ajustando caminho relativo
 
 function Banner() {
     return (
         <header className="banner">
-            <img src="/imagens/roseHead.png" alt="Banner  do projeto"/>
+            <img src={ROSEhead} alt="Banner do projeto" />
         </header>
-        
-)
-
+    );
 }
 
-export default Banner
+export default Banner;

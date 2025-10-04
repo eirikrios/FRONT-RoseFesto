@@ -10,7 +10,7 @@ const CylinderReport = ({ chartsRef, cylinderTitle, cylinderStatus }) => {
   return (
     <div className="text-right mt-4">
       <button onClick={handleDownloadPDF} className="pdf-button">
-        Baixar PDF do Relatório
+        Baixar PDF da Simulação
       </button>
     </div>
   );

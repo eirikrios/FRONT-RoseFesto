@@ -12,10 +12,18 @@ const CilindroDsnu1 = ({ onClick }) => { // recebe uma função onClick
       >
         <div className={styles.textColumn}> 
           <p className={styles.editableTextTitle} contentEditable="true">
-            Cilindro DSNU
+            Atuador Redondo DSNU 20-100-PPV
           </p>
           <p className={styles.editableTextSubtitle} contentEditable="true">
-            O cilindro DSNU da Festo é um atuador pneumático de dupla ação, normalizado conforme a norma ISO 6432, que se destaca por seu design redondo, compacto e flexível. Ele é amplamente utilizado em sistemas de automação industrial para realizar movimentos lineares de forma precisa e eficiente
+            Diâmetro do êmbolo: 20 mm
+            Curso: 100 mm
+            Área efetiva do pistão: 314 mm²
+            Força teórica (a 6 bar):
+            Avanço ≈ 188 N
+            Recuo ≈ 162 N
+            Pressão de operação: 1 a 10 bar
+            Velocidade de operação: 0.1 a 1.0 m/s
+            Amortecimento: PPV (pneumático regulável em ambas extremidades)
           </p>
         </div>
 

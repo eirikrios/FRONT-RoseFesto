@@ -15,21 +15,21 @@ const Cylinder1Display = () => {
       <div ref={chartsRef}>
         <div className="mt-6 bg-white rounded-lg p-6 shadow-xl w-full text-center">
           <CylinderHistoryChart 
-            title="Histórico Cilindro 1"
+            title="Histórico DSNU"
             tagAvancado="Avancado_1S2"
             tagRecuado="Recuado_1S1"
           />
         </div>
 
         <CylinderValveChart
-          title="Cilindro 1"
+          title="DSNU"
           tagV1="V1_12"
           tagV2="V1_14"
         />
       </div>
 
       {/* Botão apenas */}
-      <CylinderReport chartsRef={chartsRef} cylinderTitle="DSNU 1" cylinderStatus="AVANÇADO" />
+      <CylinderReport chartsRef={chartsRef} cylinderTitle="DSNU" cylinderStatus="AVANÇADO" />
     </div>
   );
 };
